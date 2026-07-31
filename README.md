@@ -8,8 +8,9 @@ I write and edit tutorials over on [raywenderlich.com](https://www.raywenderlich
 
 My alter ego:
 
-[![Ben's GitHub stats](https://github-readme-stats.vercel.app/api?username=BenIVRE&count_private=true)](https://github.com/BenIVRE)
+[![Ben's GitHub stats](https://github-stats-extended.vercel.app/api?username=BenIVRE)](https://github.com/stats-organization/github-stats-extended)
 
+- 🔭 I’m currently working on TrackSnap - an app that takes photos or screenshots of song lists and turns it into a Spotify playlist for you!
 
 <!--
 **Dover8/dover8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
