@@ -4,7 +4,7 @@ Check out [ENGAGE](https://engagevr.io/), the VR Metaverse of the business world
 
 I write and edit tutorials over on [raywenderlich.com](https://www.raywenderlich.com/u/dover) 
 
-[![Dover's GitHub stats](https://github-stats-extended.vercel.app/api?username=Dover8)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Dover8&include_all_commits=true&theme=vision-friendly-dark)](https://github-stats-extended.vercel.app/api?username=Dover8&include_all_commits=true&theme=vision-friendly-dark)
 
 My alter ego:
 
