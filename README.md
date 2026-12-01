@@ -2,7 +2,7 @@
 
 Check out [ENGAGE](https://engagevr.io/), the VR Metaverse of the business world!
 
-I write and edit tutorials over on [raywenderlich.com](https://www.raywenderlich.com/u/dover) 
+I write and edit tutorials over on [Kodeco](https://www.kodeco.com/u/dover) 
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Dover8&include_all_commits=true&theme=vision-friendly-dark)](https://github-stats-extended.vercel.app/api?username=Dover8&include_all_commits=true&theme=vision-friendly-dark)
 
